@@ -1,0 +1,4 @@
+{{#tag:tabs|
+{{#tag:tab|Foo|name={{{1|}}}}}
+{{#tab:{{{2|}}}|Bar}}
+|style=color:{{#if:{{{1|}}}|green|red}} }}
